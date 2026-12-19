@@ -5,7 +5,7 @@
     "owner": "ComicSparks",
     "description": "JM漫画全平台客户端。A comic browser，support Android / iOS / MacOS / Windows / Linux. ",
     "language": "Dart",
-    "stars": 5754,
+    "stars": 5772,
     "forks": 377,
     "topics": [
       "acg",
@@ -35,7 +35,7 @@
     "owner": "TryQuiet",
     "description": "A private, p2p alternative to Slack and Discord built on Tor & IPFS",
     "language": "TypeScript",
-    "stars": 2675,
+    "stars": 2674,
     "forks": 151,
     "topics": [
       "chat",
@@ -64,18 +64,18 @@
     "owner": "Niko1221",
     "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
     "language": "C++",
-    "stars": 65405,
-    "forks": 7244,
+    "stars": 65934,
+    "forks": 7329,
     "topics": [],
-    "pushed_at": "2026-12-16T13:12:57Z",
+    "pushed_at": "2026-12-18T06:34:08Z",
     "created_at": "2026-09-24T16:40:20Z",
     "html_url": "https://github.com/Niko1221/Strata",
     "homepage": "",
     "archived": false,
     "is_fork": false,
     "license": "MIT",
-    "size_kb": 182565,
-    "open_issues": 2897
+    "size_kb": 188051,
+    "open_issues": 2931
   },
   {
     "full_name": "CeuiLiSA/Pixiv-Shaft",
@@ -83,23 +83,23 @@
     "owner": "CeuiLiSA",
     "description": "Pixiv第三方Android客户端",
     "language": "Kotlin",
-    "stars": 8674,
-    "forks": 283,
+    "stars": 8683,
+    "forks": 282,
     "topics": [
       "android-app",
       "google-play",
       "material-ui",
       "pixiv"
     ],
-    "pushed_at": "2026-12-17T10:25:12Z",
+    "pushed_at": "2026-12-18T10:14:46Z",
     "created_at": "2019-04-01T09:59:09Z",
     "html_url": "https://github.com/CeuiLiSA/Pixiv-Shaft",
     "homepage": "",
     "archived": false,
     "is_fork": false,
     "license": "GPL-2.0",
-    "size_kb": 341359,
-    "open_issues": 8
+    "size_kb": 342241,
+    "open_issues": 9
   },
   {
     "full_name": "Tumber-ZM/PixOwO",
@@ -107,18 +107,18 @@
     "owner": "Tumber-ZM",
     "description": "PixOwO 是一款基于 Tauri 和 Rust 构建的开源 Pixiv 作品管理工具及第三方 Pixiv 客户端，旨在提供轻量、便捷的作品下载、本地归档与自动同步体验，帮助用户建立并维护自己的个人插画收藏库。",
     "language": "Rust",
-    "stars": 147,
+    "stars": 148,
     "forks": 4,
     "topics": [],
-    "pushed_at": "2026-12-17T14:09:05Z",
+    "pushed_at": "2026-12-18T10:48:25Z",
     "created_at": "2026-11-26T13:02:46Z",
     "html_url": "https://github.com/Tumber-ZM/PixOwO",
     "homepage": "",
     "archived": false,
     "is_fork": false,
     "license": "GPL-3.0",
-    "size_kb": 61134,
-    "open_issues": 6
+    "size_kb": 61269,
+    "open_issues": 4
   },
   {
     "full_name": "lyswhut/lx-music-mobile",
@@ -126,8 +126,8 @@
     "owner": "lyswhut",
     "description": "一个基于 React native 开发的音乐软件",
     "language": "TypeScript",
-    "stars": 20229,
-    "forks": 2314,
+    "stars": 20260,
+    "forks": 2316,
     "topics": [
       "javascript",
       "music-player",
@@ -149,8 +149,8 @@
     "owner": "hmjz100",
     "description": "一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / UC网盘 / 123云盘 八大网盘",
     "language": "JavaScript",
-    "stars": 43705,
-    "forks": 3113,
+    "stars": 43788,
+    "forks": 3116,
     "topics": [
       "123pan",
       "aliyun-drive",
@@ -212,8 +212,8 @@
     "owner": "bojieli",
     "description": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
     "language": "Python",
-    "stars": 61691,
-    "forks": 7286,
+    "stars": 61748,
+    "forks": 7299,
     "topics": [
       "agent",
       "agent-memory",
@@ -237,7 +237,7 @@
     "is_fork": false,
     "license": "Apache-2.0",
     "size_kb": 847430,
-    "open_issues": 23
+    "open_issues": 24
   },
   {
     "full_name": "datawhalechina/hello-agents",
@@ -245,8 +245,8 @@
     "owner": "datawhalechina",
     "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
     "language": "Python",
-    "stars": 90139,
-    "forks": 11261,
+    "stars": 90189,
+    "forks": 11263,
     "topics": [
       "agent",
       "llm",
@@ -269,23 +269,23 @@
     "owner": "Shubhamsaboo",
     "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
     "language": "Python",
-    "stars": 148365,
-    "forks": 21908,
+    "stars": 148508,
+    "forks": 21923,
     "topics": [
       "agents",
       "llms",
       "python",
       "rag"
     ],
-    "pushed_at": "2026-12-11T20:29:35Z",
+    "pushed_at": "2026-12-18T08:07:18Z",
     "created_at": "2024-04-29T05:30:25Z",
     "html_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
     "homepage": "https://www.theunwindai.com",
     "archived": false,
     "is_fork": false,
     "license": "Apache-2.0",
-    "size_kb": 225030,
-    "open_issues": 56
+    "size_kb": 225790,
+    "open_issues": 18
   },
   {
     "full_name": "alesha-pro/llm.asm",
@@ -293,8 +293,8 @@
     "owner": "alesha-pro",
     "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
     "language": "Assembly",
-    "stars": 8857,
-    "forks": 1328,
+    "stars": 8920,
+    "forks": 1340,
     "topics": [
       "assembly",
       "avx2",
@@ -319,7 +319,7 @@
     "is_fork": false,
     "license": "MIT",
     "size_kb": 10089,
-    "open_issues": 53
+    "open_issues": 66
   },
   {
     "full_name": "yetone/magpie",
@@ -327,8 +327,8 @@
     "owner": "yetone",
     "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
     "language": "Go",
-    "stars": 49884,
-    "forks": 4697,
+    "stars": 50227,
+    "forks": 4746,
     "topics": [
       "ai-agents",
       "chatgpt",
@@ -346,15 +346,15 @@
       "macos",
       "windows"
     ],
-    "pushed_at": "2026-12-17T20:45:13Z",
+    "pushed_at": "2026-12-18T23:41:58Z",
     "created_at": "2026-09-23T16:22:35Z",
     "html_url": "https://github.com/yetone/magpie",
     "homepage": "https://usemagpie.ai",
     "archived": false,
     "is_fork": false,
     "license": "MIT",
-    "size_kb": 578092,
-    "open_issues": 7131
+    "size_kb": 580555,
+    "open_issues": 7243
   },
   {
     "full_name": "nianuo/Antigravity-codex-dsh-desk",
@@ -381,8 +381,8 @@
     "owner": "moonlight-stream",
     "description": "GameStream client for Android",
     "language": "Java",
-    "stars": 7838,
-    "forks": 2001,
+    "stars": 7849,
+    "forks": 2005,
     "topics": [
       "android-app",
       "android-tv-apps",
@@ -398,7 +398,7 @@
     "is_fork": false,
     "license": "GPL-3.0",
     "size_kb": 161228,
-    "open_issues": 435
+    "open_issues": 434
   },
   {
     "full_name": "T-Auto/dsh-ops",
@@ -406,22 +406,22 @@
     "owner": "T-Auto",
     "description": "A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时",
     "language": "JavaScript",
-    "stars": 6405,
-    "forks": 255,
+    "stars": 6437,
+    "forks": 259,
     "topics": [
       "dsh",
       "dsh-plugin",
       "dsh-plugins"
     ],
-    "pushed_at": "2026-12-17T17:09:58Z",
+    "pushed_at": "2026-12-18T11:51:48Z",
     "created_at": "2026-10-08T07:09:25Z",
     "html_url": "https://github.com/T-Auto/dsh-ops",
     "homepage": "",
     "archived": false,
     "is_fork": false,
     "license": "MIT",
-    "size_kb": 12003,
-    "open_issues": 95
+    "size_kb": 12145,
+    "open_issues": 94
   },
   {
     "full_name": "voyager-crew/voyager",
@@ -429,7 +429,7 @@
     "owner": "voyager-crew",
     "description": "Enhancement suite for Gemini, AI Studio, Claude, ChatGPT & DeepSeek — plus a prompt manager for any website, DeepSeek Harness included. / 面向 Gemini、AI Studio、Claude、ChatGPT 与 DeepSeek 的增强套件；其中的提示词管理器可用于任意网站，如 DeepSeek Harness。",
     "language": "TypeScript",
-    "stars": 20974,
+    "stars": 20987,
     "forks": 712,
     "topics": [
       "ai-studio",
@@ -446,15 +446,15 @@
       "gemini",
       "safari-extension"
     ],
-    "pushed_at": "2026-12-17T23:54:03Z",
+    "pushed_at": "2026-12-18T21:21:10Z",
     "created_at": "2025-10-04T23:42:35Z",
     "html_url": "https://github.com/voyager-crew/voyager",
     "homepage": "https://voyager.nagi.fun/en",
     "archived": false,
     "is_fork": false,
     "license": "GPL-3.0",
-    "size_kb": 91811,
-    "open_issues": 12
+    "size_kb": 92340,
+    "open_issues": 5
   },
   {
     "full_name": "moeru-ai/airi",
@@ -462,8 +462,8 @@
     "owner": "moeru-ai",
     "description": "💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported.",
     "language": "TypeScript",
-    "stars": 52419,
-    "forks": 5304,
+    "stars": 52438,
+    "forks": 5306,
     "topics": [
       "ai-companion",
       "ai-vtuber",
@@ -477,15 +477,15 @@
       "vrm",
       "vtuber"
     ],
-    "pushed_at": "2026-12-17T20:52:10Z",
+    "pushed_at": "2026-12-18T22:01:24Z",
     "created_at": "2024-12-01T16:33:36Z",
     "html_url": "https://github.com/moeru-ai/airi",
     "homepage": "https://airi.moeru.ai/docs/",
     "archived": false,
     "is_fork": false,
     "license": "MIT",
-    "size_kb": 656105,
-    "open_issues": 330
+    "size_kb": 657013,
+    "open_issues": 334
   },
   {
     "full_name": "Portkey-AI/gateway",
@@ -493,8 +493,8 @@
     "owner": "Portkey-AI",
     "description": "A blazing fast AI Gateway with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly API.",
     "language": "TypeScript",
-    "stars": 13522,
-    "forks": 1445,
+    "stars": 13527,
+    "forks": 1448,
     "topics": [
       "ai-gateway",
       "gateway",
@@ -520,7 +520,7 @@
     "is_fork": false,
     "license": "MIT",
     "size_kb": 67203,
-    "open_issues": 394
+    "open_issues": 399
   },
   {
     "full_name": "lbjlaq/Antigravity-Manager",
@@ -528,51 +528,61 @@
     "owner": "lbjlaq",
     "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
     "language": "Rust",
-    "stars": 35704,
-    "forks": 3711,
+    "stars": 35745,
+    "forks": 3715,
     "topics": [
       "account-manager",
       "antigravity"
     ],
-    "pushed_at": "2026-12-17T17:38:46Z",
+    "pushed_at": "2026-12-18T21:15:20Z",
     "created_at": "2025-11-26T10:47:13Z",
     "html_url": "https://github.com/lbjlaq/Antigravity-Manager",
     "homepage": "https://lbjlaq.github.io/Antigravity-Manager/",
     "archived": false,
     "is_fork": false,
     "license": "NOASSERTION",
-    "size_kb": 130263,
-    "open_issues": 1479
+    "size_kb": 130478,
+    "open_issues": 1495
   },
   {
     "full_name": "Ebony-Vinyl/dsh-our-free-model",
     "name": "dsh-our-free-model",
     "owner": "Ebony-Vinyl",
-    "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+    "description": "Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独立服务与 Windows 桌面端，统一 OpenAI 兼容接口、多账号池、用量统计和自更新。Local AI gateway with free and account-backed channels for DeepSeek Harness, standalone service and desktop.",
     "language": "JavaScript",
-    "stars": 99336,
-    "forks": 2887,
+    "stars": 99686,
+    "forks": 2897,
     "topics": [
+      "account-pool",
       "ai-agents",
+      "ai-gateway",
+      "api-gateway",
       "deepseek",
       "deepseek-harness",
+      "desktop-app",
       "developer-tools",
       "dsh",
       "dsh-plugin",
       "free-model",
       "llm",
+      "llm-gateway",
+      "local-ai",
       "model-provider",
-      "openai-compatible"
+      "model-router",
+      "openai-compatible",
+      "qoder",
+      "self-hosted",
+      "trae"
     ],
-    "pushed_at": "2026-12-17T15:51:43Z",
+    "pushed_at": "2026-12-18T16:15:24Z",
     "created_at": "2026-09-24T16:17:19Z",
     "html_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
     "homepage": "",
     "archived": false,
     "is_fork": false,
     "license": "NOASSERTION",
-    "size_kb": 355563,
-    "open_issues": 146
+    "size_kb": 363229,
+    "open_issues": 103
   },
   {
     "full_name": "Claude-Guardian/Claude-Guardian",
@@ -580,8 +590,8 @@
     "owner": "Claude-Guardian",
     "description": "Claude Guardian is an all-in-one Claude account safety and risk prevention skill.Claude防封实战 It intelligently assesses your device, account history, network environment, and payment options, then provides personalized guidance for local, VPS, or virtual machine setups. ",
     "language": "Python",
-    "stars": 2537,
-    "forks": 284,
+    "stars": 2543,
+    "forks": 285,
     "topics": [
       "agent-skills",
       "ai-tools",
@@ -605,8 +615,8 @@
     "owner": "ccch1mneyyy",
     "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
     "language": "Dart",
-    "stars": 61518,
-    "forks": 2391,
+    "stars": 63568,
+    "forks": 2447,
     "topics": [
       "ai-agent",
       "android",
@@ -620,15 +630,15 @@
       "flutter",
       "llm"
     ],
-    "pushed_at": "2026-12-17T18:45:33Z",
+    "pushed_at": "2026-12-18T23:42:46Z",
     "created_at": "2026-10-25T08:09:52Z",
     "html_url": "https://github.com/ccch1mneyyy/dsh-Go",
     "homepage": "",
     "archived": false,
     "is_fork": false,
     "license": "AGPL-3.0",
-    "size_kb": 1200116,
-    "open_issues": 1731
+    "size_kb": 1201220,
+    "open_issues": 1765
   },
   {
     "full_name": "Stapxs/Stapxs-QQ-Lite-2.0",
@@ -636,8 +646,8 @@
     "owner": "Stapxs",
     "description": "一个兼容 OneBot 协议的第三方 QQ 客户端。 Web、全平台实现！",
     "language": "Vue",
-    "stars": 1414,
-    "forks": 113,
+    "stars": 1415,
+    "forks": 114,
     "topics": [
       "desktop",
       "onebot",
@@ -661,18 +671,18 @@
     "owner": "Droid-Deck",
     "description": "DroidDeck brings the SteamOS experience to Android",
     "language": "Kotlin",
-    "stars": 25080,
-    "forks": 1290,
+    "stars": 25190,
+    "forks": 1295,
     "topics": [],
-    "pushed_at": "2026-12-17T23:56:34Z",
+    "pushed_at": "2026-12-18T23:59:18Z",
     "created_at": "2026-09-24T15:14:13Z",
     "html_url": "https://github.com/Droid-Deck/DroidDeck",
     "homepage": "https://droid-deck.dev/",
     "archived": false,
     "is_fork": false,
     "license": "GPL-3.0",
-    "size_kb": 666217,
-    "open_issues": 980
+    "size_kb": 676899,
+    "open_issues": 1007
   },
   {
     "full_name": "HKUDS/DeepTutor",
@@ -680,8 +690,8 @@
     "owner": "HKUDS",
     "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info",
     "language": "Python",
-    "stars": 68035,
-    "forks": 8224,
+    "stars": 68160,
+    "forks": 8254,
     "topics": [
       "ai-agents",
       "ai-tutor",
@@ -693,15 +703,15 @@
       "multi-agent-systems",
       "rag"
     ],
-    "pushed_at": "2026-12-17T08:39:31Z",
+    "pushed_at": "2026-12-18T16:07:43Z",
     "created_at": "2025-12-28T15:35:54Z",
     "html_url": "https://github.com/HKUDS/DeepTutor",
     "homepage": "http://arxiv.org/abs/2604.26962",
     "archived": false,
     "is_fork": false,
     "license": "Apache-2.0",
-    "size_kb": 317919,
-    "open_issues": 499
+    "size_kb": 320427,
+    "open_issues": 542
   },
   {
     "full_name": "DSPBluePrints/FactoryBluePrints",
@@ -747,8 +757,8 @@
     "owner": "Open-LLM-VTuber",
     "description": "Talk to any LLM with hands-free voice interaction, voice interruption, and Live2D avatar running locally across platforms",
     "language": "Python",
-    "stars": 15324,
-    "forks": 1890,
+    "stars": 15339,
+    "forks": 1891,
     "topics": [
       "ai",
       "ai-companion",
@@ -777,8 +787,8 @@
     "owner": "eternity4719",
     "description": "高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。",
     "language": "HTML",
-    "stars": 79533,
-    "forks": 7060,
+    "stars": 79613,
+    "forks": 7061,
     "topics": [],
     "pushed_at": "2026-12-09T02:16:22Z",
     "created_at": "2026-09-07T01:53:36Z",
@@ -796,7 +806,7 @@
     "owner": "rockbenben",
     "description": "番茄作家 MD/TXT 批量上传，定时排期、多卷、后台静默运行。存稿一次排完几个月的更新，不用每天手动发。每章发完都上平台核对有没有真的发出去，漏了哪几章直接列出来。",
     "language": "Python",
-    "stars": 49,
+    "stars": 50,
     "forks": 16,
     "topics": [
       "automation",
@@ -828,8 +838,8 @@
     "owner": "Tianyu199509",
     "description": "A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets.",
     "language": "C#",
-    "stars": 11380,
-    "forks": 612,
+    "stars": 11443,
+    "forks": 615,
     "topics": [
       "desktop-cleanup",
       "desktop-organizer",
@@ -851,15 +861,15 @@
       "winui-3",
       "winui3"
     ],
-    "pushed_at": "2026-12-17T14:13:19Z",
+    "pushed_at": "2026-12-18T11:07:44Z",
     "created_at": "2026-06-11T10:55:22Z",
     "html_url": "https://github.com/Tianyu199509/DeskBox",
     "homepage": "https://deskbox.fun",
     "archived": false,
     "is_fork": false,
     "license": "GPL-3.0",
-    "size_kb": 178783,
-    "open_issues": 137
+    "size_kb": 172963,
+    "open_issues": 138
   },
   {
     "full_name": "casvisor/casvisor",
@@ -867,7 +877,7 @@
     "owner": "casvisor",
     "description": "An open-source bastion host (jump server) for SSH, RDP, VNC and Telnet with web access, session recording, audit logs and Casdoor SSO",
     "language": "Go",
-    "stars": 1510,
+    "stars": 1513,
     "forks": 118,
     "topics": [
       "audit",
@@ -905,7 +915,7 @@
     "owner": "microsoft",
     "description": "🪄 Flint is a visualization language that lets AI agents reliably create expressive, good-looking charts from simple, human-editable chart specs.",
     "language": "TypeScript",
-    "stars": 4647,
+    "stars": 4649,
     "forks": 276,
     "topics": [
       "ai-agents",
@@ -913,14 +923,14 @@
       "data-visualization",
       "mcp-server"
     ],
-    "pushed_at": "2026-12-16T19:38:18Z",
+    "pushed_at": "2026-12-18T18:26:57Z",
     "created_at": "2026-05-13T00:00:28Z",
     "html_url": "https://github.com/microsoft/flint-chart",
     "homepage": "https://microsoft.github.io/flint-chart/",
     "archived": false,
     "is_fork": false,
     "license": "MIT",
-    "size_kb": 73311,
+    "size_kb": 65754,
     "open_issues": 41
   },
   {
@@ -929,7 +939,7 @@
     "owner": "Jasonzhu1207",
     "description": "Local Android file converter built with Kotlin and Jetpack Compose. Convert files on device, with no ads, accounts, or upload-based fallback.",
     "language": "Kotlin",
-    "stars": 2136,
+    "stars": 2141,
     "forks": 67,
     "topics": [
       "android-app",
@@ -968,8 +978,8 @@
     "owner": "chuspeeism",
     "description": "An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX.",
     "language": "JavaScript",
-    "stars": 11908,
-    "forks": 978,
+    "stars": 11937,
+    "forks": 979,
     "topics": [
       "agent-skill",
       "ai-agent",
@@ -1002,8 +1012,8 @@
     "owner": "helloianneo",
     "description": "中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill",
     "language": "",
-    "stars": 13581,
-    "forks": 1561,
+    "stars": 13587,
+    "forks": 1563,
     "topics": [
       "ai-agent",
       "chinese",
@@ -1029,8 +1039,8 @@
     "owner": "virgiliojr94",
     "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
     "language": "Python",
-    "stars": 40519,
-    "forks": 4355,
+    "stars": 40569,
+    "forks": 4364,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -1054,7 +1064,7 @@
     "is_fork": false,
     "license": "MIT",
     "size_kb": 3080,
-    "open_issues": 34
+    "open_issues": 37
   },
   {
     "full_name": "deepseek-ai/deepseek-harness",
@@ -1062,8 +1072,8 @@
     "owner": "deepseek-ai",
     "description": "DeepSeek Harness: Everything is a Plugin.",
     "language": "TypeScript",
-    "stars": 296698,
-    "forks": 37324,
+    "stars": 297226,
+    "forks": 37409,
     "topics": [
       "ai-agents",
       "cordis",
@@ -1126,7 +1136,7 @@
     "owner": "JOYCEQL",
     "description": "free online AI resume editor，the only official website is  https://magicv.art",
     "language": "TypeScript",
-    "stars": 11761,
+    "stars": 11764,
     "forks": 1217,
     "topics": [
       "ai",
@@ -1147,7 +1157,7 @@
     "is_fork": false,
     "license": "NOASSERTION",
     "size_kb": 351529,
-    "open_issues": 8
+    "open_issues": 9
   },
   {
     "full_name": "liketrek/TREK",
@@ -1155,8 +1165,8 @@
     "owner": "liketrek",
     "description": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in.",
     "language": "TypeScript",
-    "stars": 16415,
-    "forks": 1415,
+    "stars": 16435,
+    "forks": 1419,
     "topics": [
       "budget-tracker",
       "collaborative",
@@ -1178,15 +1188,15 @@
       "tripit",
       "wanderlog"
     ],
-    "pushed_at": "2026-12-15T10:47:32Z",
+    "pushed_at": "2026-12-18T22:01:11Z",
     "created_at": "2026-03-19T11:51:54Z",
     "html_url": "https://github.com/liketrek/TREK",
     "homepage": "https://demo.liketrek.com",
     "archived": false,
     "is_fork": false,
     "license": "AGPL-3.0",
-    "size_kb": 718443,
-    "open_issues": 44
+    "size_kb": 718809,
+    "open_issues": 37
   },
   {
     "full_name": "OpenMontageInc/OpenMontage",
@@ -1194,8 +1204,8 @@
     "owner": "OpenMontageInc",
     "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
     "language": "Python",
-    "stars": 89308,
-    "forks": 12218,
+    "stars": 89510,
+    "forks": 12257,
     "topics": [
       "agent",
       "agentic-ai",
@@ -1217,15 +1227,15 @@
       "video-generation",
       "video-production"
     ],
-    "pushed_at": "2026-12-17T17:16:34Z",
+    "pushed_at": "2026-12-18T17:19:47Z",
     "created_at": "2026-03-29T15:23:22Z",
     "html_url": "https://github.com/OpenMontageInc/OpenMontage",
     "homepage": "https://openmontage.video/",
     "archived": false,
     "is_fork": false,
     "license": "AGPL-3.0",
-    "size_kb": 78618,
-    "open_issues": 382
+    "size_kb": 78636,
+    "open_issues": 394
   },
   {
     "full_name": "crosspoint-reader/crosspoint-reader",
@@ -1233,8 +1243,8 @@
     "owner": "crosspoint-reader",
     "description": "Open-source e-reader firmware",
     "language": "C++",
-    "stars": 9290,
-    "forks": 2648,
+    "stars": 9305,
+    "forks": 2660,
     "topics": [
       "e-reader",
       "eink",
@@ -1244,15 +1254,15 @@
       "esp32",
       "firmware"
     ],
-    "pushed_at": "2026-12-17T23:31:35Z",
+    "pushed_at": "2026-12-18T12:28:51Z",
     "created_at": "2025-12-03T11:01:12Z",
     "html_url": "https://github.com/crosspoint-reader/crosspoint-reader",
     "homepage": "https://crosspointreader.com",
     "archived": false,
     "is_fork": false,
     "license": "NOASSERTION",
-    "size_kb": 116194,
-    "open_issues": 699
+    "size_kb": 116259,
+    "open_issues": 702
   },
   {
     "full_name": "SillyTavern/SillyTavern",
@@ -1260,22 +1270,22 @@
     "owner": "SillyTavern",
     "description": "LLM Frontend for Power Users.",
     "language": "JavaScript",
-    "stars": 36861,
-    "forks": 6868,
+    "stars": 36900,
+    "forks": 6872,
     "topics": [
       "ai",
       "chat",
       "llm"
     ],
-    "pushed_at": "2026-12-17T16:40:30Z",
+    "pushed_at": "2026-12-18T23:50:50Z",
     "created_at": "2023-02-09T10:19:24Z",
     "html_url": "https://github.com/SillyTavern/SillyTavern",
     "homepage": "https://sillytavern.app",
     "archived": false,
     "is_fork": false,
     "license": "AGPL-3.0",
-    "size_kb": 218489,
-    "open_issues": 578
+    "size_kb": 219034,
+    "open_issues": 566
   },
   {
     "full_name": "weave-os/router",
@@ -1283,8 +1293,8 @@
     "owner": "weave-os",
     "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
     "language": "Go",
-    "stars": 6508,
-    "forks": 337,
+    "stars": 6515,
+    "forks": 336,
     "topics": [
       "agentic-coding",
       "ai-gateway",
@@ -1294,15 +1304,15 @@
       "model-router",
       "openai-compatible"
     ],
-    "pushed_at": "2026-12-17T23:41:53Z",
+    "pushed_at": "2026-12-18T07:27:45Z",
     "created_at": "2026-04-27T17:56:27Z",
     "html_url": "https://github.com/weave-os/router",
     "homepage": "https://weaveos.com/products/router",
     "archived": false,
     "is_fork": false,
     "license": "Apache-2.0",
-    "size_kb": 45961,
-    "open_issues": 463
+    "size_kb": 45964,
+    "open_issues": 468
   },
   {
     "full_name": "lss233/kirara-ai",
@@ -1310,7 +1320,7 @@
     "owner": "lss233",
     "description": "🤖 可 DIY 的 多模态 AI 聊天机器人 | 🚀 快速接入 微信、 QQ、Telegram、等聊天平台 | 🦈支持DeepSeek、Grok、Claude、Ollama、Gemini、OpenAI | 工作流系统、网页搜索、AI画图、人设调教、虚拟女仆、语音对话 | ",
     "language": "Python",
-    "stars": 19512,
+    "stars": 19569,
     "forks": 1852,
     "topics": [
       "bard",
@@ -1350,8 +1360,8 @@
     "owner": "Hypostasis-Cat",
     "description": "CN Windows 多网卡聚合与网络加速工具。一键融合有线、Wi-Fi、热点等连接，实现多路径传输与智能流量调度。 EN Windows multi-NIC network accelerator. Combine Ethernet, Wi-Fi, hotspots and more for multi-path transmission and smart traffic routing.",
     "language": "Go",
-    "stars": 4352,
-    "forks": 179,
+    "stars": 4364,
+    "forks": 182,
     "topics": [
       "fluent",
       "go",
@@ -1378,7 +1388,7 @@
     "owner": "AlexanderZhou01",
     "description": "Chinese software copyright application template document",
     "language": "",
-    "stars": 4639,
+    "stars": 4635,
     "forks": 571,
     "topics": [],
     "pushed_at": "2025-09-05T07:52:05Z",
@@ -1397,22 +1407,22 @@
     "owner": "emdash-cms",
     "description": "EmDash is a full-stack TypeScript CMS based on Astro; the spiritual successor to WordPress",
     "language": "TypeScript",
-    "stars": 14858,
-    "forks": 1445,
+    "stars": 14873,
+    "forks": 1448,
     "topics": [
       "astro",
       "cms",
       "emdash",
       "typescript"
     ],
-    "pushed_at": "2026-12-17T23:15:15Z",
+    "pushed_at": "2026-12-18T19:02:00Z",
     "created_at": "2026-04-01T08:45:02Z",
     "html_url": "https://github.com/emdash-cms/emdash",
     "homepage": "https://emdashcms.com",
     "archived": false,
     "is_fork": false,
     "license": "MIT",
-    "size_kb": 541818,
+    "size_kb": 552923,
     "open_issues": 313
   },
   {
@@ -1421,17 +1431,17 @@
     "owner": "refactoringhq",
     "description": "Desktop app to manage markdown knowledge bases",
     "language": "TypeScript",
-    "stars": 20714,
-    "forks": 1439,
+    "stars": 20720,
+    "forks": 1442,
     "topics": [],
-    "pushed_at": "2026-12-18T00:00:11Z",
+    "pushed_at": "2026-12-18T19:30:17Z",
     "created_at": "2026-02-14T19:43:14Z",
     "html_url": "https://github.com/refactoringhq/tolaria",
     "homepage": "https://tolaria.md",
     "archived": false,
     "is_fork": false,
     "license": "AGPL-3.0",
-    "size_kb": 120228,
+    "size_kb": 119747,
     "open_issues": 85
   },
   {
@@ -1440,8 +1450,8 @@
     "owner": "smol-machines",
     "description": "An embeddable, portable, branchable virtual machine to safely run Agents locally.",
     "language": "Rust",
-    "stars": 7399,
-    "forks": 406,
+    "stars": 7407,
+    "forks": 407,
     "topics": [
       "agent-sandbox",
       "ai-agents",
@@ -1456,15 +1466,15 @@
       "virtual-machine",
       "virtualization"
     ],
-    "pushed_at": "2026-12-17T20:25:02Z",
+    "pushed_at": "2026-12-18T22:57:22Z",
     "created_at": "2025-12-18T23:25:15Z",
     "html_url": "https://github.com/smol-machines/smolvm",
     "homepage": "https://smolmachines.com",
     "archived": false,
     "is_fork": false,
     "license": "Apache-2.0",
-    "size_kb": 76562,
-    "open_issues": 95
+    "size_kb": 76672,
+    "open_issues": 97
   },
   {
     "full_name": "Imbad0202/academic-research-skills",
@@ -1472,8 +1482,8 @@
     "owner": "Imbad0202",
     "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
     "language": "Python",
-    "stars": 61041,
-    "forks": 4623,
+    "stars": 61114,
+    "forks": 4637,
     "topics": [
       "academic-pipeline",
       "academic-writing",
@@ -1484,15 +1494,15 @@
       "peer-review",
       "prompt-engineering"
     ],
-    "pushed_at": "2026-12-17T04:33:21Z",
+    "pushed_at": "2026-12-18T07:23:21Z",
     "created_at": "2026-02-26T06:31:01Z",
     "html_url": "https://github.com/Imbad0202/academic-research-skills",
     "homepage": "https://buymeacoffee.com/crucify020v",
     "archived": false,
     "is_fork": false,
     "license": "NOASSERTION",
-    "size_kb": 27033,
-    "open_issues": 62
+    "size_kb": 28109,
+    "open_issues": 63
   },
   {
     "full_name": "hardikpandya/stop-slop",
@@ -1500,8 +1510,8 @@
     "owner": "hardikpandya",
     "description": "A skill file for removing AI tells from prose",
     "language": "",
-    "stars": 19687,
-    "forks": 1463,
+    "stars": 19706,
+    "forks": 1465,
     "topics": [],
     "pushed_at": "2026-03-17T18:50:39Z",
     "created_at": "2026-01-11T12:00:59Z",
@@ -1519,8 +1529,8 @@
     "owner": "earthtojake",
     "description": "Design physical products with AI",
     "language": "Python",
-    "stars": 28969,
-    "forks": 2776,
+    "stars": 29035,
+    "forks": 2783,
     "topics": [
       "agents",
       "ai-agents",
@@ -1532,15 +1542,15 @@
       "stp",
       "text-to-cad"
     ],
-    "pushed_at": "2026-12-17T07:15:42Z",
+    "pushed_at": "2026-12-18T23:18:29Z",
     "created_at": "2026-04-22T01:09:45Z",
     "html_url": "https://github.com/earthtojake/text-to-cad",
     "homepage": "https://www.texttocad.dev",
     "archived": false,
     "is_fork": false,
     "license": "MIT",
-    "size_kb": 423467,
-    "open_issues": 51
+    "size_kb": 423491,
+    "open_issues": 55
   },
   {
     "full_name": "THU-MAIC/OpenMAIC",
@@ -1548,18 +1558,18 @@
     "owner": "THU-MAIC",
     "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
     "language": "TypeScript",
-    "stars": 47746,
-    "forks": 7325,
+    "stars": 47898,
+    "forks": 7353,
     "topics": [],
-    "pushed_at": "2026-12-17T18:23:54Z",
+    "pushed_at": "2026-12-18T20:07:57Z",
     "created_at": "2026-03-11T10:13:16Z",
     "html_url": "https://github.com/THU-MAIC/OpenMAIC",
     "homepage": "",
     "archived": false,
     "is_fork": false,
     "license": "MIT",
-    "size_kb": 278585,
-    "open_issues": 68
+    "size_kb": 278812,
+    "open_issues": 61
   },
   {
     "full_name": "echo-loop/Echo-Loop",
@@ -1567,7 +1577,7 @@
     "owner": "echo-loop",
     "description": "Echo Loop 是最专业的英语精听 App，通过精听、跟读、盲听、复述和间隔复习，自动驱动你把每一段音频练懂、练熟、练到会说。",
     "language": "Dart",
-    "stars": 5210,
+    "stars": 5215,
     "forks": 537,
     "topics": [
       "ai",
@@ -1579,14 +1589,14 @@
       "spaced-repetition",
       "speaking-practice"
     ],
-    "pushed_at": "2026-12-16T17:02:35Z",
+    "pushed_at": "2026-12-18T17:40:35Z",
     "created_at": "2026-05-07T08:41:45Z",
     "html_url": "https://github.com/echo-loop/Echo-Loop",
     "homepage": "https://www.echo-loop.top",
     "archived": false,
     "is_fork": false,
     "license": "NOASSERTION",
-    "size_kb": 50180,
+    "size_kb": 51515,
     "open_issues": 49
   },
   {
@@ -1595,7 +1605,7 @@
     "owner": "dorukkumkumoglu",
     "description": "Optocam Zero is a Raspberry Pi Zero based compact digital camera made using off the shelf components.",
     "language": "Python",
-    "stars": 955,
+    "stars": 956,
     "forks": 38,
     "topics": [
       "camera",
@@ -1622,18 +1632,18 @@
     "owner": "antirez",
     "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
     "language": "C",
-    "stars": 24641,
-    "forks": 2426,
+    "stars": 24718,
+    "forks": 2438,
     "topics": [],
-    "pushed_at": "2026-12-16T18:20:42Z",
+    "pushed_at": "2026-12-18T18:00:04Z",
     "created_at": "2026-05-06T17:17:05Z",
     "html_url": "https://github.com/antirez/ds4",
     "homepage": "",
     "archived": false,
     "is_fork": false,
     "license": "MIT",
-    "size_kb": 62149,
-    "open_issues": 908
+    "size_kb": 62335,
+    "open_issues": 932
   },
   {
     "full_name": "unchihugo/FluentFlyout",
@@ -1641,7 +1651,7 @@
     "owner": "unchihugo",
     "description": "The modern Flyout app for Windows 11, built with Fluent 2 Design principles. Media Flyouts, Taskbar Widgets and more.",
     "language": "C#",
-    "stars": 5091,
+    "stars": 5095,
     "forks": 268,
     "topics": [
       "acrylic",
@@ -1659,15 +1669,15 @@
       "windows",
       "windows-11"
     ],
-    "pushed_at": "2026-12-16T21:06:02Z",
+    "pushed_at": "2026-12-18T12:36:13Z",
     "created_at": "2024-10-13T15:14:42Z",
     "html_url": "https://github.com/unchihugo/FluentFlyout",
     "homepage": "https://fluentflyout.com",
     "archived": false,
     "is_fork": false,
     "license": "GPL-3.0",
-    "size_kb": 25258,
-    "open_issues": 395
+    "size_kb": 25230,
+    "open_issues": 392
   },
   {
     "full_name": "millionco/react-doctor",
@@ -1675,7 +1685,7 @@
     "owner": "millionco",
     "description": "Your agent writes bad React. This catches it",
     "language": "TypeScript",
-    "stars": 15331,
+    "stars": 15334,
     "forks": 509,
     "topics": [
       "agents",
@@ -1692,7 +1702,7 @@
     "is_fork": false,
     "license": "NOASSERTION",
     "size_kb": 138770,
-    "open_issues": 532
+    "open_issues": 534
   },
   {
     "full_name": "bleachbit/bleachbit",
@@ -1700,8 +1710,8 @@
     "owner": "bleachbit",
     "description": "BleachBit system cleaner for Windows and Linux",
     "language": "Python",
-    "stars": 7822,
-    "forks": 498,
+    "stars": 7831,
+    "forks": 497,
     "topics": [
       "antiforensics",
       "bleachbit",
@@ -1724,15 +1734,15 @@
       "windows",
       "windows-desktop"
     ],
-    "pushed_at": "2026-12-17T17:06:07Z",
+    "pushed_at": "2026-12-18T22:41:23Z",
     "created_at": "2014-03-10T01:40:31Z",
     "html_url": "https://github.com/bleachbit/bleachbit",
     "homepage": "https://www.bleachbit.org",
     "archived": false,
     "is_fork": false,
     "license": "GPL-3.0",
-    "size_kb": 38908,
-    "open_issues": 246
+    "size_kb": 40183,
+    "open_issues": 241
   },
   {
     "full_name": "liaohch3/claude-tap",
@@ -1740,8 +1750,8 @@
     "owner": "liaohch3",
     "description": "Intercept and inspect Coding Agent API traffic from Claude Code, Codex CLI, Gemini CLI, Cursor CLI, OpenCode, Kimi/Kimi Code, Pi, and Hermes in a local trace viewer.",
     "language": "Python",
-    "stars": 3391,
-    "forks": 302,
+    "stars": 3392,
+    "forks": 303,
     "topics": [
       "agent-debugging",
       "agent-observability",
@@ -1764,14 +1774,14 @@
       "trace",
       "trace-viewer"
     ],
-    "pushed_at": "2026-12-17T22:43:14Z",
+    "pushed_at": "2026-12-18T22:40:47Z",
     "created_at": "2026-02-15T12:51:26Z",
     "html_url": "https://github.com/liaohch3/claude-tap",
     "homepage": "",
     "archived": false,
     "is_fork": false,
     "license": "MIT",
-    "size_kb": 128819,
+    "size_kb": 128899,
     "open_issues": 48
   },
   {
@@ -1780,7 +1790,7 @@
     "owner": "Andyyyy64",
     "description": "Find the local LLM that actually runs and performs best on your hardware. Ranked by real, recency-aware benchmarks, not parameter count. One command, run it instantly.",
     "language": "Python",
-    "stars": 6935,
+    "stars": 6936,
     "forks": 389,
     "topics": [
       "localllm"
@@ -1793,7 +1803,7 @@
     "is_fork": false,
     "license": "MIT",
     "size_kb": 10958,
-    "open_issues": 12
+    "open_issues": 13
   },
   {
     "full_name": "tw93/Kami",
@@ -1801,7 +1811,7 @@
     "owner": "tw93",
     "description": "👩‍🚒 Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint.",
     "language": "HTML",
-    "stars": 12854,
+    "stars": 12861,
     "forks": 598,
     "topics": [
       "agent-skills",
@@ -1829,8 +1839,8 @@
     "owner": "anthropics",
     "description": "Public repository for Agent Skills",
     "language": "Python",
-    "stars": 209074,
-    "forks": 24474,
+    "stars": 209505,
+    "forks": 24529,
     "topics": [
       "agent-skills"
     ],
@@ -1842,7 +1852,7 @@
     "is_fork": false,
     "license": "",
     "size_kb": 6426,
-    "open_issues": 1634
+    "open_issues": 1642
   },
   {
     "full_name": "steipete/CodexBar",
@@ -1850,8 +1860,8 @@
     "owner": "steipete",
     "description": "Show usage stats for OpenAI Codex and Claude Code, without having to login.",
     "language": "Swift",
-    "stars": 23800,
-    "forks": 2336,
+    "stars": 23817,
+    "forks": 2341,
     "topics": [
       "ai",
       "claude-code",
@@ -1866,7 +1876,7 @@
     "is_fork": false,
     "license": "MIT",
     "size_kb": 399290,
-    "open_issues": 28
+    "open_issues": 37
   },
   {
     "full_name": "fancyboi999/ai-engineering-from-scratch-zh",
@@ -1874,8 +1884,8 @@
     "owner": "fancyboi999",
     "description": "Agent工程师最全学习路径 · 从零精通 AI 工程 · 20 阶段 542 课 · 中文全量翻译 + 配套站点 + 动画讲解视频 · 如何成为 AI Agent 工程师的修成指南",
     "language": "Python",
-    "stars": 1415,
-    "forks": 210,
+    "stars": 1420,
+    "forks": 213,
     "topics": [
       "agents",
       "ai",
@@ -1898,14 +1908,14 @@
       "transformers",
       "tutorial"
     ],
-    "pushed_at": "2026-12-16T11:07:59Z",
+    "pushed_at": "2026-12-18T01:59:26Z",
     "created_at": "2026-05-26T12:45:07Z",
     "html_url": "https://github.com/fancyboi999/ai-engineering-from-scratch-zh",
     "homepage": "https://aieng-zh.cn",
     "archived": false,
     "is_fork": false,
     "license": "MIT",
-    "size_kb": 136852,
+    "size_kb": 136886,
     "open_issues": 0
   },
   {
@@ -1914,8 +1924,8 @@
     "owner": "rohitg00",
     "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
     "language": "Python",
-    "stars": 83492,
-    "forks": 15053,
+    "stars": 83604,
+    "forks": 15092,
     "topics": [
       "agents",
       "ai",
@@ -1938,15 +1948,15 @@
       "tutorial",
       "typescript"
     ],
-    "pushed_at": "2026-12-16T12:45:01Z",
+    "pushed_at": "2026-12-18T23:52:44Z",
     "created_at": "2026-03-18T18:38:02Z",
     "html_url": "https://github.com/rohitg00/ai-engineering-from-scratch",
     "homepage": "https://aiengineeringfromscratch.com",
     "archived": false,
     "is_fork": false,
     "license": "MIT",
-    "size_kb": 212038,
-    "open_issues": 81
+    "size_kb": 212997,
+    "open_issues": 82
   },
   {
     "full_name": "nexu-io/open-design",
@@ -1954,8 +1964,8 @@
     "owner": "nexu-io",
     "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
     "language": "TypeScript",
-    "stars": 112612,
-    "forks": 12631,
+    "stars": 112728,
+    "forks": 12642,
     "topics": [
       "agent-skills",
       "ai-design",
@@ -1978,15 +1988,15 @@
       "ui-generator",
       "vibe-coding"
     ],
-    "pushed_at": "2026-12-17T18:03:53Z",
+    "pushed_at": "2026-12-18T18:03:50Z",
     "created_at": "2026-04-28T04:25:20Z",
     "html_url": "https://github.com/nexu-io/open-design",
     "homepage": "https://open-design.ai",
     "archived": false,
     "is_fork": false,
     "license": "Apache-2.0",
-    "size_kb": 3665776,
-    "open_issues": 1640
+    "size_kb": 3666312,
+    "open_issues": 1647
   },
   {
     "full_name": "Geniusay/ChopperBot",
@@ -2013,8 +2023,8 @@
     "owner": "agentscope-ai",
     "description": "Build and run agents you can see, understand and trust.",
     "language": "Python",
-    "stars": 37689,
-    "forks": 4073,
+    "stars": 37736,
+    "forks": 4078,
     "topics": [
       "agent",
       "chatbot",
@@ -2029,15 +2039,15 @@
       "voice-agent",
       "voice-assistant"
     ],
-    "pushed_at": "2026-12-17T12:49:39Z",
+    "pushed_at": "2026-12-18T04:20:21Z",
     "created_at": "2024-01-12T03:41:59Z",
     "html_url": "https://github.com/agentscope-ai/agentscope",
     "homepage": "https://docs.agentscope.io/",
     "archived": false,
     "is_fork": false,
     "license": "Apache-2.0",
-    "size_kb": 71442,
-    "open_issues": 912
+    "size_kb": 71766,
+    "open_issues": 928
   },
   {
     "full_name": "mattpocock/skills",
@@ -2045,17 +2055,17 @@
     "owner": "mattpocock",
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
     "language": "Shell",
-    "stars": 350824,
-    "forks": 29743,
+    "stars": 352023,
+    "forks": 29848,
     "topics": [],
-    "pushed_at": "2026-12-17T12:00:34Z",
+    "pushed_at": "2026-12-18T14:01:40Z",
     "created_at": "2026-02-03T11:15:53Z",
     "html_url": "https://github.com/mattpocock/skills",
     "homepage": "https://aihero.dev/skills",
     "archived": false,
     "is_fork": false,
     "license": "MIT",
-    "size_kb": 2759,
+    "size_kb": 2749,
     "open_issues": 229
   },
   {
@@ -2064,8 +2074,8 @@
     "owner": "JuliusBrussee",
     "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
     "language": "Go",
-    "stars": 127290,
-    "forks": 7451,
+    "stars": 127506,
+    "forks": 7476,
     "topics": [
       "ai",
       "anthropic",
@@ -2086,7 +2096,7 @@
     "is_fork": false,
     "license": "Apache-2.0",
     "size_kb": 25618,
-    "open_issues": 176
+    "open_issues": 180
   },
   {
     "full_name": "alchaincyf/huashu-design",
@@ -2094,8 +2104,8 @@
     "owner": "alchaincyf",
     "description": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
     "language": "HTML",
-    "stars": 32461,
-    "forks": 3372,
+    "stars": 32525,
+    "forks": 3373,
     "topics": [
       "agent-skills",
       "ai-design",
@@ -2134,8 +2144,8 @@
     "owner": "Thysrael",
     "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
     "language": "Python",
-    "stars": 16029,
-    "forks": 2346,
+    "stars": 16053,
+    "forks": 2352,
     "topics": [
       "aggregator",
       "feishu-bot",
@@ -2146,14 +2156,14 @@
       "python",
       "webhook"
     ],
-    "pushed_at": "2026-12-17T06:50:04Z",
+    "pushed_at": "2026-12-18T06:49:46Z",
     "created_at": "2026-02-20T08:22:45Z",
     "html_url": "https://github.com/Thysrael/Horizon",
     "homepage": "https://www.horizon1123.top",
     "archived": false,
     "is_fork": false,
     "license": "MIT",
-    "size_kb": 17929,
+    "size_kb": 18025,
     "open_issues": 3
   },
   {
@@ -2162,7 +2172,7 @@
     "owner": "nezhahq",
     "description": ":trollface: Self-hosted, lightweight server and website monitoring and O&M tool",
     "language": "Go",
-    "stars": 10460,
+    "stars": 10461,
     "forks": 1603,
     "topics": [
       "monitoring",
@@ -2185,7 +2195,7 @@
     "owner": "luongnv89",
     "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
     "language": "Python",
-    "stars": 48048,
+    "stars": 48059,
     "forks": 5811,
     "topics": [
       "claude-code",
@@ -2200,7 +2210,7 @@
     "is_fork": false,
     "license": "MIT",
     "size_kb": 21849,
-    "open_issues": 62
+    "open_issues": 65
   },
   {
     "full_name": "filebrowser/filebrowser",
@@ -2235,7 +2245,7 @@
     "owner": "dedicatedcode",
     "description": "Reitti is a comprehensive personal location tracking and analysis application that helps you understand your movement patterns and significant places. The name \"Reitti\" comes from Finnish, meaning \"route\" or \"path\".",
     "language": "Java",
-    "stars": 2746,
+    "stars": 2747,
     "forks": 91,
     "topics": [
       "geolocation",
@@ -2244,15 +2254,15 @@
       "owntracks-recorder",
       "timeline"
     ],
-    "pushed_at": "2026-12-17T18:43:40Z",
+    "pushed_at": "2026-12-18T09:25:05Z",
     "created_at": "2025-05-25T06:45:03Z",
     "html_url": "https://github.com/dedicatedcode/reitti",
     "homepage": "https://www.dedicatedcode.com/projects/reitti/",
     "archived": false,
     "is_fork": false,
     "license": "AGPL-3.0",
-    "size_kb": 99789,
-    "open_issues": 27
+    "size_kb": 99793,
+    "open_issues": 28
   },
   {
     "full_name": "ellite/Wallos",
@@ -2260,8 +2270,8 @@
     "owner": "ellite",
     "description": "Wallos: Open-source, self-hostable personal subscription tracker. Visualize your recurring expenses, manage your budget, and save money.",
     "language": "PHP",
-    "stars": 9010,
-    "forks": 487,
+    "stars": 9013,
+    "forks": 488,
     "topics": [
       "budgeting",
       "docker",
@@ -2278,7 +2288,7 @@
     "is_fork": false,
     "license": "GPL-3.0",
     "size_kb": 9742,
-    "open_issues": 81
+    "open_issues": 82
   },
   {
     "full_name": "francescopace/espectre",
@@ -2286,8 +2296,8 @@
     "owner": "francescopace",
     "description": "Wi-Fi motion sensing platform for ESP32. C++ SDK, ESPHome, Native, and Matter frontends, browser tools, and a CLI for the full device lifecycle. GPLv3 and commercial licensing.",
     "language": "Python",
-    "stars": 10003,
-    "forks": 754,
+    "stars": 10008,
+    "forks": 755,
     "topics": [
       "arduino-library",
       "csi",
@@ -2302,14 +2312,14 @@
       "wifi",
       "wifi-sensing"
     ],
-    "pushed_at": "2026-12-17T07:59:21Z",
+    "pushed_at": "2026-12-18T23:40:35Z",
     "created_at": "2025-10-26T10:41:51Z",
     "html_url": "https://github.com/francescopace/espectre",
     "homepage": "https://espectre.dev/",
     "archived": false,
     "is_fork": false,
     "license": "GPL-3.0",
-    "size_kb": 443133,
+    "size_kb": 443763,
     "open_issues": 2
   },
   {
@@ -2318,7 +2328,7 @@
     "owner": "Done-0",
     "description": "Legacy-Mess Detector – assess the “legacy-mess level” of your code and output a beautiful report",
     "language": "TypeScript",
-    "stars": 7316,
+    "stars": 7317,
     "forks": 331,
     "topics": [],
     "pushed_at": "2026-09-07T14:34:11Z",
@@ -2337,7 +2347,7 @@
     "owner": "dulnan",
     "description": "Smooth drawing with mouse, finger or other pointing device",
     "language": "TypeScript",
-    "stars": 1387,
+    "stars": 1388,
     "forks": 39,
     "topics": [
       "brush",
@@ -2364,8 +2374,8 @@
     "owner": "eythaann",
     "description": "The Fully Customizable Desktop Environment for Windows 10/11.",
     "language": "Rust",
-    "stars": 19017,
-    "forks": 716,
+    "stars": 19033,
+    "forks": 717,
     "topics": [
       "app-launcher",
       "desktop-application",
@@ -2403,21 +2413,21 @@
     "owner": "github",
     "description": "The open-source repo for docs.github.com",
     "language": "TypeScript",
-    "stars": 21705,
-    "forks": 70018,
+    "stars": 21709,
+    "forks": 70027,
     "topics": [
       "docs",
       "works-with-codespaces"
     ],
-    "pushed_at": "2026-12-17T23:27:04Z",
+    "pushed_at": "2026-12-18T23:24:16Z",
     "created_at": "2019-05-31T15:57:39Z",
     "html_url": "https://github.com/github/docs",
     "homepage": "https://docs.github.com",
     "archived": false,
     "is_fork": false,
     "license": "CC-BY-4.0",
-    "size_kb": 2385397,
-    "open_issues": 63
+    "size_kb": 2385599,
+    "open_issues": 64
   },
   {
     "full_name": "karpathy/rendergit",
@@ -2444,7 +2454,7 @@
     "owner": "BloopAI",
     "description": "Get 10X more out of Claude Code, Codex or any coding agent",
     "language": "Rust",
-    "stars": 29034,
+    "stars": 29048,
     "forks": 3097,
     "topics": [
       "agent",
@@ -2461,7 +2471,7 @@
     "is_fork": false,
     "license": "Apache-2.0",
     "size_kb": 104781,
-    "open_issues": 475
+    "open_issues": 476
   },
   {
     "full_name": "farion1231/cc-switch",
@@ -2469,8 +2479,8 @@
     "owner": "farion1231",
     "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
     "language": "Rust",
-    "stars": 162115,
-    "forks": 10523,
+    "stars": 162386,
+    "forks": 10538,
     "topics": [
       "ai-tools",
       "claude-code",
@@ -2492,15 +2502,15 @@
       "tauri",
       "wsl-support"
     ],
-    "pushed_at": "2026-12-17T13:41:21Z",
+    "pushed_at": "2026-12-18T14:22:47Z",
     "created_at": "2025-08-04T14:16:16Z",
     "html_url": "https://github.com/farion1231/cc-switch",
     "homepage": "https://ccswitch.io",
     "archived": false,
     "is_fork": false,
     "license": "MIT",
-    "size_kb": 136547,
-    "open_issues": 798
+    "size_kb": 135664,
+    "open_issues": 812
   },
   {
     "full_name": "NightTeam/invoice-manager",
@@ -2527,7 +2537,7 @@
     "owner": "pythonstock",
     "description": "stock，股票系统。使用python进行开发。",
     "language": "Python",
-    "stars": 7890,
+    "stars": 7891,
     "forks": 2347,
     "topics": [],
     "pushed_at": "2026-05-07T07:42:21Z",
@@ -2546,8 +2556,8 @@
     "owner": "slopus",
     "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
     "language": "Swift",
-    "stars": 25107,
-    "forks": 2173,
+    "stars": 25117,
+    "forks": 2177,
     "topics": [
       "agent-orchestration",
       "ai-agents",
@@ -2559,15 +2569,15 @@
       "grok",
       "hacktoberfest"
     ],
-    "pushed_at": "2026-12-17T23:51:44Z",
+    "pushed_at": "2026-12-18T23:51:58Z",
     "created_at": "2025-07-18T05:53:18Z",
     "html_url": "https://github.com/slopus/happy",
     "homepage": "https://happy.engineering/",
     "archived": false,
     "is_fork": false,
     "license": "MIT",
-    "size_kb": 586744,
-    "open_issues": 1145
+    "size_kb": 589590,
+    "open_issues": 1149
   },
   {
     "full_name": "simonoppowa/OpenNutriTracker",
@@ -2575,8 +2585,8 @@
     "owner": "simonoppowa",
     "description": "🍴 OpenNutriTracker is a free and open source calorie tracker with a focus on simplicity and privacy.",
     "language": "Dart",
-    "stars": 3247,
-    "forks": 474,
+    "stars": 3251,
+    "forks": 475,
     "topics": [
       "android",
       "barcode-scanner",
@@ -2637,8 +2647,8 @@
     "owner": "Turbo1123",
     "description": "肉包 Roubao 2.0 for iPhone: open-source iOS AI agent with owner-authorized Micro-X UI control, custom models, resumable tasks and PDF reports. No Wi-Fi, jailbreak, computer or extra hardware at runtime (Mac + USB setup required). Legacy Android retained.",
     "language": "Swift",
-    "stars": 2432,
-    "forks": 262,
+    "stars": 2434,
+    "forks": 264,
     "topics": [
       "agent-harness",
       "ai-agents",
@@ -2677,8 +2687,8 @@
     "owner": "QuantumNous",
     "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
     "language": "Go",
-    "stars": 53682,
-    "forks": 13178,
+    "stars": 53741,
+    "forks": 13191,
     "topics": [
       "ai-gateway",
       "api-management",
@@ -2700,7 +2710,7 @@
     "is_fork": false,
     "license": "AGPL-3.0",
     "size_kb": 104025,
-    "open_issues": 1262
+    "open_issues": 1283
   },
   {
     "full_name": "pjialin/py12306",
@@ -2708,7 +2718,7 @@
     "owner": "pjialin",
     "description": "🚂 12306 购票助手，支持集群，多账号，多任务购票以及 Web 页面管理 ",
     "language": "Python",
-    "stars": 14974,
+    "stars": 14973,
     "forks": 3560,
     "topics": [],
     "pushed_at": "2026-10-01T17:48:50Z",
@@ -2727,18 +2737,18 @@
     "owner": "garrytan",
     "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
     "language": "TypeScript",
-    "stars": 34482,
-    "forks": 5139,
+    "stars": 34515,
+    "forks": 5144,
     "topics": [],
-    "pushed_at": "2026-12-18T00:02:15Z",
+    "pushed_at": "2026-12-18T23:49:33Z",
     "created_at": "2026-04-05T14:40:56Z",
     "html_url": "https://github.com/garrytan/gbrain",
     "homepage": "",
     "archived": false,
     "is_fork": false,
     "license": "MIT",
-    "size_kb": 2809562,
-    "open_issues": 771
+    "size_kb": 2821943,
+    "open_issues": 1253
   },
   {
     "full_name": "memstechtips/Winhance",
@@ -2746,8 +2756,8 @@
     "owner": "memstechtips",
     "description": "Application designed to optimize, customize and enhance your Windows experience.",
     "language": "C#",
-    "stars": 15778,
-    "forks": 734,
+    "stars": 15809,
+    "forks": 737,
     "topics": [
       "autounattend",
       "bloatware",
@@ -2778,7 +2788,7 @@
     "is_fork": false,
     "license": "NOASSERTION",
     "size_kb": 55863,
-    "open_issues": 7
+    "open_issues": 8
   },
   {
     "full_name": "Tosencen/XMSLEEP",
@@ -2809,8 +2819,8 @@
     "owner": "newsnext",
     "description": "Elegant reading of real-time and hottest news",
     "language": "TypeScript",
-    "stars": 22753,
-    "forks": 6224,
+    "stars": 22759,
+    "forks": 6222,
     "topics": [
       "elegant",
       "news"
@@ -2831,7 +2841,7 @@
     "owner": "HuLaSpark",
     "description": "🍀 A cross-platform instant messaging desktop application with exceptional performance built on Rust + Vue3, compatible with Windows, macOS, Linux, Android, and iOS（一款基于Rust+Vue3极致性能的跨平台即时通讯桌面应用，兼容Windows、MacOS、Linux、Android、IOS）",
     "language": "Vue",
-    "stars": 7903,
+    "stars": 7904,
     "forks": 1085,
     "topics": [
       "chatbot",
@@ -2848,15 +2858,15 @@
       "windows-10",
       "windows-11"
     ],
-    "pushed_at": "2026-12-17T01:08:30Z",
+    "pushed_at": "2026-12-18T08:08:06Z",
     "created_at": "2024-01-16T00:24:53Z",
     "html_url": "https://github.com/HuLaSpark/HuLa",
     "homepage": "https://hulaspark.com",
     "archived": false,
     "is_fork": false,
     "license": "Apache-2.0",
-    "size_kb": 99604,
-    "open_issues": 24
+    "size_kb": 99651,
+    "open_issues": 23
   },
   {
     "full_name": "vikiboss/60s",
@@ -2864,7 +2874,7 @@
     "owner": "vikiboss",
     "description": "⏰ 60s API 免费接口。每天 60 秒看世界、奥运奖牌榜、小红书/B站/微博/抖音/知乎热搜、金价、油价、天气、翻译、壁纸、Epic 游戏、二维码、猫眼票房｜一系列 高质量、开源、可靠、全球 CDN 加速 的开放 API 集合，支持 Docker / Deno / Bun / Cloudflare Workers / Node.js 部署",
     "language": "TypeScript",
-    "stars": 6025,
+    "stars": 6028,
     "forks": 1171,
     "topics": [
       "60s",
@@ -2883,14 +2893,14 @@
       "weibo",
       "youdao"
     ],
-    "pushed_at": "2026-12-16T05:02:15Z",
+    "pushed_at": "2026-12-18T10:31:52Z",
     "created_at": "2022-11-30T01:19:43Z",
     "html_url": "https://github.com/vikiboss/60s",
     "homepage": "https://docs.60s-api.viki.moe",
     "archived": false,
     "is_fork": false,
     "license": "MIT",
-    "size_kb": 3002,
+    "size_kb": 3006,
     "open_issues": 5
   },
   {
@@ -2899,8 +2909,8 @@
     "owner": "garrytan",
     "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
     "language": "TypeScript",
-    "stars": 144662,
-    "forks": 21454,
+    "stars": 144861,
+    "forks": 21472,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -2908,15 +2918,15 @@
       "code-review",
       "codex"
     ],
-    "pushed_at": "2026-12-17T23:50:21Z",
+    "pushed_at": "2026-12-18T23:47:50Z",
     "created_at": "2026-03-11T21:22:45Z",
     "html_url": "https://github.com/garrytan/gstack",
     "homepage": "",
     "archived": false,
     "is_fork": false,
     "license": "MIT",
-    "size_kb": 331345,
-    "open_issues": 71
+    "size_kb": 334845,
+    "open_issues": 56
   },
   {
     "full_name": "andrewyng/context-hub",
@@ -2924,7 +2934,7 @@
     "owner": "andrewyng",
     "description": "",
     "language": "JavaScript",
-    "stars": 14008,
+    "stars": 14010,
     "forks": 1200,
     "topics": [],
     "pushed_at": "2026-05-31T18:41:45Z",
@@ -2943,8 +2953,8 @@
     "owner": "ruvnet",
     "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
     "language": "Rust",
-    "stars": 107664,
-    "forks": 14024,
+    "stars": 107721,
+    "forks": 14026,
     "topics": [
       "claude",
       "claude-code",
@@ -2966,15 +2976,15 @@
       "wifi",
       "wifi-security"
     ],
-    "pushed_at": "2026-12-17T18:09:24Z",
+    "pushed_at": "2026-12-18T18:11:34Z",
     "created_at": "2025-06-07T04:32:30Z",
     "html_url": "https://github.com/ruvnet/RuView",
     "homepage": "https://cognitum.one",
     "archived": false,
     "is_fork": false,
     "license": "MIT",
-    "size_kb": 429815,
-    "open_issues": 430
+    "size_kb": 429816,
+    "open_issues": 434
   },
   {
     "full_name": "rtk-ai/rtk",
@@ -2982,8 +2992,8 @@
     "owner": "rtk-ai",
     "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
     "language": "Rust",
-    "stars": 90205,
-    "forks": 5862,
+    "stars": 90310,
+    "forks": 5871,
     "topics": [
       "agentic-coding",
       "ai-coding",
@@ -2999,15 +3009,15 @@
       "rust",
       "token-optimization"
     ],
-    "pushed_at": "2026-12-17T18:30:28Z",
+    "pushed_at": "2026-12-18T16:20:16Z",
     "created_at": "2026-01-22T16:54:16Z",
     "html_url": "https://github.com/rtk-ai/rtk",
     "homepage": "https://www.rtk-ai.app",
     "archived": false,
     "is_fork": false,
     "license": "Apache-2.0",
-    "size_kb": 21854,
-    "open_issues": 1764
+    "size_kb": 21878,
+    "open_issues": 1769
   },
   {
     "full_name": "abhigyanpatwari/GitNexus",
@@ -3015,18 +3025,18 @@
     "owner": "abhigyanpatwari",
     "description": "GitNexus: The Zero-Server Code Intelligence Engine ",
     "language": "TypeScript",
-    "stars": 49211,
-    "forks": 5496,
+    "stars": 49226,
+    "forks": 5498,
     "topics": [],
-    "pushed_at": "2026-12-17T20:13:47Z",
+    "pushed_at": "2026-12-18T23:11:37Z",
     "created_at": "2025-08-02T23:20:31Z",
     "html_url": "https://github.com/abhigyanpatwari/GitNexus",
     "homepage": "https://gitnexus.vercel.app",
     "archived": false,
     "is_fork": false,
     "license": "NOASSERTION",
-    "size_kb": 148422,
-    "open_issues": 318
+    "size_kb": 150923,
+    "open_issues": 304
   },
   {
     "full_name": "iOfficeAI/OfficeCLI",
@@ -3034,8 +3044,8 @@
     "owner": "iOfficeAI",
     "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
     "language": "C#",
-    "stars": 34120,
-    "forks": 2352,
+    "stars": 34147,
+    "forks": 2354,
     "topics": [
       "agent",
       "ai",
@@ -3060,7 +3070,7 @@
     "is_fork": false,
     "license": "Apache-2.0",
     "size_kb": 322488,
-    "open_issues": 151
+    "open_issues": 155
   },
   {
     "full_name": "521xueweihan/HelloGitHub",
@@ -3068,8 +3078,8 @@
     "owner": "521xueweihan",
     "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
     "language": "Python",
-    "stars": 195958,
-    "forks": 13547,
+    "stars": 196227,
+    "forks": 13554,
     "topics": [
       "awesome",
       "github",
@@ -3084,7 +3094,7 @@
     "is_fork": false,
     "license": "",
     "size_kb": 12839,
-    "open_issues": 1987
+    "open_issues": 2019
   },
   {
     "full_name": "jay3-yy/BiliPai",
@@ -3092,18 +3102,18 @@
     "owner": "jay3-yy",
     "description": "原生、纯净、可扩展 —— 重新定义你的 B 站体验",
     "language": "Kotlin",
-    "stars": 5778,
-    "forks": 477,
+    "stars": 5796,
+    "forks": 478,
     "topics": [],
-    "pushed_at": "2026-12-17T16:24:28Z",
+    "pushed_at": "2026-12-18T17:37:12Z",
     "created_at": "2025-11-28T11:17:48Z",
     "html_url": "https://github.com/jay3-yy/BiliPai",
     "homepage": "https://t.me/bilipai666",
     "archived": false,
     "is_fork": false,
     "license": "GPL-3.0",
-    "size_kb": 551397,
-    "open_issues": 590
+    "size_kb": 555914,
+    "open_issues": 592
   },
   {
     "full_name": "JefferyHcool/BiliNote",
@@ -3111,18 +3121,18 @@
     "owner": "JefferyHcool",
     "description": "AI 视频笔记生成工具 让 AI 为你的视频做笔记",
     "language": "Python",
-    "stars": 7956,
+    "stars": 7962,
     "forks": 1004,
     "topics": [],
-    "pushed_at": "2026-09-01T03:33:03Z",
+    "pushed_at": "2026-12-18T08:22:09Z",
     "created_at": "2025-04-13T09:41:22Z",
     "html_url": "https://github.com/JefferyHcool/BiliNote",
     "homepage": "https://www.bilinote.app/",
     "archived": false,
     "is_fork": false,
     "license": "MIT",
-    "size_kb": 65160,
-    "open_issues": 202
+    "size_kb": 64457,
+    "open_issues": 187
   },
   {
     "full_name": "yujincheng08/BiliRoaming",
@@ -3130,7 +3140,7 @@
     "owner": "yujincheng08",
     "description": "哔哩漫游，解除B站客户端番剧区域限制的Xposed模块，并且提供其他小功能。An Xposed module that unblocks bangumi area limit of BILIBILI with miscellaneous features.",
     "language": "Kotlin",
-    "stars": 11504,
+    "stars": 11503,
     "forks": 774,
     "topics": [
       "bilibili",
@@ -3171,8 +3181,8 @@
     "owner": "macrozheng",
     "description": "mall项目是一套电商系统，包括前台商城系统及后台管理系统，基于Spring Boot+MyBatis实现，采用Docker容器化部署。 前台商城系统包含首页门户、商品推荐、商品搜索、商品展示、购物车、订单流程、会员中心、客户服务、帮助中心等模块。 后台管理系统包含商品管理、订单管理、会员管理、促销管理、运营管理、内容管理、统计报表、财务管理、权限管理、设置等模块。",
     "language": "Java",
-    "stars": 85105,
-    "forks": 29789,
+    "stars": 85115,
+    "forks": 29788,
     "topics": [
       "docker",
       "elasticsearch",
